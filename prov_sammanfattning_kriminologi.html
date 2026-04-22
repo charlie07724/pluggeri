@@ -1,0 +1,321 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-sans)}
+.wrap{padding:1rem 0;max-width:680px}
+h1{font-size:22px;font-weight:500;color:var(--color-text-primary);margin-bottom:4px}
+.sub{font-size:13px;color:var(--color-text-secondary);margin-bottom:1.5rem}
+.section{margin-bottom:1.5rem;border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);overflow:hidden}
+.section-header{padding:12px 16px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:var(--color-background-secondary)}
+.section-header h2{font-size:16px;font-weight:500;color:var(--color-text-primary)}
+.badge{font-size:11px;padding:3px 8px;border-radius:20px;font-weight:500}
+.b-blue{background:#E6F1FB;color:#0C447C}
+.b-teal{background:#E1F5EE;color:#085041}
+.b-amber{background:#FAEEDA;color:#633806}
+.b-purple{background:#EEEDFE;color:#3C3489}
+.b-coral{background:#FAECE7;color:#712B13}
+.arrow{font-size:12px;color:var(--color-text-secondary);transition:transform 0.2s}
+.arrow.open{transform:rotate(90deg)}
+.section-body{padding:16px;display:none;background:var(--color-background-primary)}
+.section-body.open{display:block}
+.topic{margin-bottom:14px;padding-bottom:14px;border-bottom:0.5px solid var(--color-border-tertiary)}
+.topic:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none}
+.topic-title{font-size:14px;font-weight:500;color:var(--color-text-primary);margin-bottom:6px}
+.topic p,.topic li{font-size:13px;color:var(--color-text-secondary);line-height:1.6}
+.topic ul{padding-left:16px;margin-top:4px}
+.topic li{margin-bottom:2px}
+.highlight{background:#FAEEDA;color:#633806;padding:2px 6px;border-radius:4px;font-size:12px;font-weight:500}
+.debate-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.debate-card{padding:10px 12px;border-radius:var(--border-radius-md);border:0.5px solid var(--color-border-tertiary)}
+.for-card{background:#EAF3DE}
+.mot-card{background:#FCEBEB}
+.debate-card p{font-size:12px;line-height:1.5;color:var(--color-text-primary)}
+.debate-card .label{font-size:11px;font-weight:500;margin-bottom:4px}
+.for-card .label{color:#3B6D11}
+.mot-card .label{color:#A32D2D}
+.key-box{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:10px 14px;margin-top:8px;border-left:3px solid #378ADD}
+.key-box p{font-size:12px;color:var(--color-text-secondary);line-height:1.6}
+.key-box strong{color:var(--color-text-primary);font-weight:500}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tag{font-size:11px;padding:3px 8px;border-radius:20px;background:var(--color-background-secondary);color:var(--color-text-secondary);border:0.5px solid var(--color-border-tertiary)}
+</style>
+<div class="wrap">
+<h1>Provsammanfattning — Kriminologi</h1>
+<p class="sub">Kapitel 5 (s. 97–108) + Kapitel 10 (s. 195–204) + Straffrättsteori + Aktuell debatt</p>
+
+<div class="section">
+  <div class="section-header" onclick="toggle(this)">
+    <h2>A. Straffrättsteorier</h2>
+    <div style="display:flex;align-items:center;gap:8px"><span class="badge b-purple">Teori</span><span class="arrow">▶</span></div>
+  </div>
+  <div class="section-body">
+    <div class="topic">
+      <div class="topic-title">Varför har vi straff? — Två huvudkategorier</div>
+      <p>Straffrättsteorier förklarar varför staten straffar och vad straffet ska uppnå.</p>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Absoluta teorier (egenvärde)</div>
+      <p>Straffet är ett nödvändigt och moraliskt rätt svar på brottet — oavsett konsekvenser.</p>
+      <ul>
+        <li><span class="highlight">Vedergällningsteorin</span> — gärningspersonen förtjänar straff. Staten hämnas i samhällets namn för att undvika privata hämndspiraler.</li>
+        <li>Talionsteorin ("öga för öga") och skuldprincipen hör hit.</li>
+        <li>Immanuel Kant är klassisk företrädare.</li>
+      </ul>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Relativa teorier (medel för ändamål)</div>
+      <p>Straffet ska leda till positiva samhällskonsekvenser — framåtsyftande.</p>
+      <ul>
+        <li><span class="highlight">Individualprevention</span> — avskräcka/rehabilitera gärningspersonen själv.</li>
+        <li><span class="highlight">Allmänprevention</span> — avskräcka allmänheten från att begå brott.</li>
+        <li>Att skydda offer och samhället från brottslighet.</li>
+      </ul>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Den klassiska straffrättsskolan (1700-talet)</div>
+      <p>Cesare Beccaria och Jeremy Bentham — relativ syn, fokus på individualprevention.</p>
+      <ul>
+        <li><span class="highlight">Proportionalitetsprincipen</span>: straffet ska motsvara brottets allvarlighet — inte för hårt, inte för milt.</li>
+        <li>Straffet ska vara kännbart nog att avhålla från återfall.</li>
+        <li>Beccaria: dödsstraffet är inte effektivt, avskräckning fungerar inte långsiktigt.</li>
+      </ul>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Nulla poena sine lege</div>
+      <p>Latinskt uttryck = "inget straff utan lag". Legalitetsprincipen: ett brott är bara ett brott om det är lagstadgat när det begås. Ingen retroaktiv straffbeläggning.</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header" onclick="toggle(this)">
+    <h2>B. Straff och påföljder</h2>
+    <div style="display:flex;align-items:center;gap:8px"><span class="badge b-blue">Kap. 10</span><span class="arrow">▶</span></div>
+  </div>
+  <div class="section-body">
+    <div class="topic">
+      <div class="topic-title">Tre syften med påföljder</div>
+      <ul>
+        <li>Individualprevention</li>
+        <li>Allmänprevention</li>
+        <li>Skydda offer och samhälle</li>
+      </ul>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Straff: Böter och fängelse</div>
+      <ul>
+        <li><strong>Dagsböter</strong>: 30–150 st, 50–1 000 kr/dag beroende på inkomst. Rättvist — lika kännbart för alla.</li>
+        <li><strong>Penningböter</strong>: fast belopp för alla (t.ex. 3 000 kr för rött ljus).</li>
+        <li><strong>Normerade böter</strong>: beräknas efter särskild grund (ovanligt idag).</li>
+        <li><strong>Fängelse</strong>: 14 dagar–18 år (tidsbestämt) eller livstid. Villkorlig frigivning efter 2/3 av strafftiden.</li>
+      </ul>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Andra påföljder</div>
+      <ul>
+        <li><strong>Villkorlig dom</strong>: ingen inlåsning, 2 års prövotid. Kan kombineras med böter/samhällstjänst.</li>
+        <li><strong>Skyddstillsyn</strong>: 3 års prövotid, övervakas av frivården. Kan kombineras med fängelse (14 dagar–3 mån).</li>
+        <li><strong>Samhällstjänst</strong>: 40–240 timmar oavlönat arbete.</li>
+        <li><strong>Elektronisk fotboja</strong>: vid max 6 månaders straff — sändare på vristen, dygnet-runt-övervakning.</li>
+        <li><strong>Överlämnande till särskild vård</strong>: rättspsykiatrisk vård (allvarlig psykisk störning), LVM (missbruk), LVU (unga).</li>
+      </ul>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Försvårande omständigheter (BrB 29:2)</div>
+      <div class="tag-row">
+        <span class="tag">Avsåg allvarligare följd</span>
+        <span class="tag">Stor hänsynslöshet</span>
+        <span class="tag">Utnyttjade underläge</span>
+        <span class="tag">Förtroendeställning</span>
+        <span class="tag">Övertalet annan</span>
+        <span class="tag">Organiserad brottslighet</span>
+        <span class="tag">Hatbrott</span>
+        <span class="tag">Skador mot barn</span>
+        <span class="tag">Hedersmotiv</span>
+      </div>
+      <p style="margin-top:6px">Synnerligen försvårande: skjutvapen/sprängämnen på allmän plats.</p>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Förmildrande omständigheter (BrB 29:3)</div>
+      <div class="tag-row">
+        <span class="tag">Föregicks av kränkning</span>
+        <span class="tag">Allvarlig psykisk störning</span>
+        <span class="tag">Bristande utveckling</span>
+        <span class="tag">Stark medmänsklighet</span>
+        <span class="tag">Nöd/nödvärn</span>
+      </div>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Ansvarsfrihet (BrB 24 kap.)</div>
+      <ul>
+        <li><strong>Nödvärn</strong>: allvarligt hot mot person/egendom</li>
+        <li><strong>Putativt nödvärn</strong>: trodde att fara förelåg (t.ex. låtsaspistol)</li>
+        <li><strong>Nödsituation</strong>: liv/hälsa/egendom hotad</li>
+        <li><strong>Nödvärnsexcess</strong>: panikslagen, kunde inte besinna sig</li>
+        <li><strong>Tjänsteutövande</strong>: t.ex. polismans rätt att använda visst våld</li>
+        <li><strong>Samtycke till våld</strong>: t.ex. i en brottningsmatch</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header" onclick="toggle(this)">
+    <h2>C. Brottsutredningen — tekniska metoder</h2>
+    <div style="display:flex;align-items:center;gap:8px"><span class="badge b-teal">Kap. 5 s.97–104</span><span class="arrow">▶</span></div>
+  </div>
+  <div class="section-body">
+    <div class="topic">
+      <div class="topic-title">Grundfrågor i en förundersökning</div>
+      <p>Vad hände? När? Vem? Var? Hur? — Polis/åklagare leder utredningen.</p>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Kriminalteknik — NFC + RMV</div>
+      <ul>
+        <li><strong>NFC (Nationellt forensiskt centrum)</strong>: laboratorieanalyser, brottsplatsbedömningar. Frågor: blod, droger, skoavtryck, vapen, brand.</li>
+        <li><strong>RMV (Rättsmedicinalverket)</strong>: rättspsykiatriska utredningar (§7-undersökningar), rättsintyg vid skador, dödsorsaksutredning. 1 000–1 500 §7-undersökningar/år.</li>
+      </ul>
+    </div>
+    <div class="topic">
+      <div class="topic-title">DNA</div>
+      <ul>
+        <li>Unikt för varje person — finns i blod, saliv, sperma, hår med hudceller.</li>
+        <li><strong>Utredningsregistret</strong>: misstänkta för brott med fängelsestraff.</li>
+        <li><strong>DNA-registret</strong>: dömda. Tas bort efter avtjänat straff + preskription.</li>
+        <li><strong>Spårregistret</strong>: okopplade brottsplatsspår.</li>
+        <li><strong>Elimineringsregistret</strong>: personal vid polisen.</li>
+        <li>Prümutbytet: EU-samarbete om att söka i varandras DNA-, fingeravtrycks- och fordonsregister.</li>
+        <li>DNA-baserad släktforskning: vid grova brott, ladda upp i databas för att hitta släktingar.</li>
+        <li>DNA-baserade fantombilder: hår-, hud-, ögonfärg → ansiktsmall.</li>
+      </ul>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Saliv, sperma, hår, fingeravtryck</div>
+      <ul>
+        <li>Salivprov (topsning) = kroppsbesiktning. Alla skäligen misstänkta med fängelse i straffskalan ska topsas.</li>
+        <li>Hårstrån med hudceller → DNA. Hår utan hudceller → förgiftning (50–100 strån).</li>
+        <li>Fingeravtryck = papillarmönster. Förändras inte med åldern. Jämförs med fingeravtrycksregistret.</li>
+      </ul>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Vapen, sprängämnen, droger, digitalt</div>
+      <ul>
+        <li>Vapen provskjuts, spår sparas i nationellt register.</li>
+        <li>NBDC = Nationellt bombdatacenter — analyserar sprängämnen.</li>
+        <li>Droger analyseras för typ och styrka (även godis kan vara narkotika).</li>
+        <li><strong>Digital forensik</strong>: IT-utrustning säkras snabbt. Krypterade chattar, automatisk bildanalys, laserskanning (3D-modell av brottsplats).</li>
+        <li>Specialsökhundar: kriminalsökhundar, brottsplatsundersökande, sprängämnes-/narkotikahundar. Upp till 24 h efter brott.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header" onclick="toggle(this)">
+    <h2>D. Vittnespsykologi</h2>
+    <div style="display:flex;align-items:center;gap:8px"><span class="badge b-teal">Kap. 5 s.105–108</span><span class="arrow">▶</span></div>
+  </div>
+  <div class="section-body">
+    <div class="topic">
+      <div class="topic-title">Tre faser i minnets process</div>
+      <ul>
+        <li><strong>Inkodning</strong>: påverkas av känslomässig laddning, vittnets glasögon/hörsel/rus, situationen (mörkt, maskerad gärningsman). Person hotad med kniv minns kniven bäst.</li>
+        <li><strong>Inlagring (lagring)</strong>: minnesblek­ning med tid. Social påverkan (pratar med andra, läser om händelsen). Rekonsolidering — varje gång minnet aktiveras förändras det.</li>
+        <li><strong>Återerinring</strong>: interferens (blandar ihop filmer/händelser). Ledande frågor kan "lura" vittnet. Rekonsolidering gör minnet opålitligare.</li>
+      </ul>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Intervjustrategier</div>
+      <ul>
+        <li><strong>Kognitiv intervju</strong>: återskapa den känslomässiga miljön, lukter, ljud. Berätta i omvänd kronologisk ordning.</li>
+        <li><strong>Fri återgivning</strong>: lägst risk för fel — öppet: "Vad hände?"</li>
+        <li><strong>Öppen fråga</strong>: "Hur var rånaren klädd?"</li>
+        <li><strong>Sluten fråga</strong>: hög risk — "Bar rånaren handskar?"</li>
+        <li><strong>Ledande fråga</strong>: "Var det så att rånaren hade gröna handskar?" — sämst.</li>
+        <li><strong>Vilseledande fråga</strong>: knuffar i fel riktning — undviks.</li>
+        <li>Upprepade intervjuer ökar tillförlitligheten.</li>
+      </ul>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Vittneskonfrontation</div>
+      <ul>
+        <li>Minst 6, helst 8–10 figuranter med liknande utseende.</li>
+        <li><strong>Simultan</strong>: alla visas samtidigt (kan jämföra).</li>
+        <li><strong>Sekventiell</strong>: en i taget — minskar jämförelseeffekt.</li>
+        <li><strong>Enkelkonfrontation</strong>: bara en person visas — används vid särmärke.</li>
+        <li>Bilder/foto, videoupptagning eller verkliga figuranter bakom spegelvägg.</li>
+        <li>Vittnesstöd och medhörning minskar nervositet.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header" onclick="toggle(this)">
+    <h2>E. Aktuell debatt — kemisk kastrering & unga</h2>
+    <div style="display:flex;align-items:center;gap:8px"><span class="badge b-coral">Debatt</span><span class="arrow">▶</span></div>
+  </div>
+  <div class="section-body">
+    <div class="topic">
+      <div class="topic-title">Kemisk kastrering av pedofiler</div>
+      <p>Moderaterna, SD, KD och S är positiva till att kräva kemisk kastrering som villkor för villkorlig frigivning av dömda pedofiler.</p>
+      <div class="key-box">
+        <p><strong>Vad är det?</strong> Antitestosteronbehandling (tablett/injektion) som dämpar sexlust. Verkar inom dagar, håller 3–4 månader.</p>
+      </div>
+      <div class="debate-grid" style="margin-top:10px">
+        <div class="debate-card for-card">
+          <div class="label">Argument för</div>
+          <p>Minskar risk för återfall. Används framgångsrikt i andra länder. Skyddar barn. Frivilligt i den mån personen samtycker för att få komma ut.</p>
+        </div>
+        <div class="debate-card mot-card">
+          <div class="label">Argument emot</div>
+          <p>Kränker kroppslig integritet. Läkartidningen: dåligt genomtänkt. Effekten upphör när behandlingen avslutas. Risk för populism och "hetsjakt".</p>
+        </div>
+      </div>
+      <p style="margin-top:8px;font-size:12px;color:var(--color-text-secondary)">Relaterat till straffrättsteori: Absolut teori = straff för förtjänst. Relativ = skydda samhället (individualprevention).</p>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Sänkt straffbarhetsålder (prop. april 2026)</div>
+      <ul>
+        <li>Straffbarhetsåldern sänks tillfälligt (5 år) till <strong>13 år</strong> för brott med minst 4 års fängelse i straffskalan (mord, grov våldtäkt, grovt vapenbrott).</li>
+        <li>Ungdomsreduktionen tas bort helt för 18–20-åringar (behandlas som vuxna).</li>
+        <li>Straffmaximum höjs till 18 år för lagöverträdare under 18 år.</li>
+        <li>Fängelse på särskilda barn/ungdomsavdelningar inom Kriminalvården.</li>
+        <li>Träder i kraft 2–3 juli 2026.</li>
+      </ul>
+      <div class="debate-grid" style="margin-top:10px">
+        <div class="debate-card for-card">
+          <div class="label">Argument för</div>
+          <p>Skyddar samhället. Ger brottsoffer upprättelse. Allvarlig brottslighet bland unga kryper ned i åldrarna. Stärker straffsystemets trovärdighet.</p>
+        </div>
+        <div class="debate-card mot-card">
+          <div class="label">Argument emot</div>
+          <p>Fängelse ger kumulativa nackdelar för unga. Forskning visar att hårdare straff inte minskar ungdomsbrottslighet. Rehabilitering är effektivare.</p>
+        </div>
+      </div>
+    </div>
+    <div class="topic">
+      <div class="topic-title">Fängelse — för och emot (kriminalpolitisk debatt)</div>
+      <div class="debate-grid">
+        <div class="debate-card for-card">
+          <div class="label">Argument för fängelse</div>
+          <p>Vedergällning/hämnd. Avskräcker. Skyddar samhället under strafftiden. Ger brottsoffer upprättelse.</p>
+        </div>
+        <div class="debate-card mot-card">
+          <div class="label">Argument emot</div>
+          <p>Hög återfallsfrekvens. Kriminologer: brottspreventiv effekt begränsad. Kumulativa nackdelar. Vård och rehabilitering kan vara effektivare.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<script>
+function toggle(header){
+  const body=header.nextElementSibling;
+  const arrow=header.querySelector('.arrow');
+  body.classList.toggle('open');
+  arrow.classList.toggle('open');
+}
+document.querySelector('.section-header').click();
+</script>
